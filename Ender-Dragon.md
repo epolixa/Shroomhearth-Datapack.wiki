@@ -1,0 +1,1 @@
+The Ender Dragon fight is enhanced by functionality provided by the Shroomhearth Datapack.
