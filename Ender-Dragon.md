@@ -22,4 +22,4 @@ When the Ender Dragon directly hits a player with its body, a "bite" sound is pl
 If a player takes too much successive damage from the Dragon's breath pools, they will be teleported randomly within the battle area.
 
 # Defeating
-When the Ender Dragon is slain, all mobs and pillars summoned by it will be cleared and a Dragon egg will appear on the End Portal if one is not there already. The Ender Dragon will also drop one broken Elytra. All players involved in the battle will then be granted Endchants on applicable items.
+When the Ender Dragon is slain, all mobs and pillars summoned by it will be cleared and a Dragon egg will appear on the End Portal if one is not there already. The Ender Dragon will also drop one broken Elytra. All players involved in the battle will then be granted [Endchants](https://github.com/epolixa/Shroomhearth-Datapack/wiki/Endchants) on applicable items.
