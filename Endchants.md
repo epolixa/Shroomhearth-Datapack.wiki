@@ -1,6 +1,6 @@
 "Endchants" or "Endchanting" is a feature of the Shroomhearth Datapack that provides means to bestow items with leveled enchantments that are one level above the vanilla maximum.
 
-Defeating the Ender Dragon is the primary method of obtaining Endchants. When the Dragon is slain, all players involved in the battle will receive a random Endchant on an item in their equipment slots. 
+Defeating the [Ender Dragon](https://github.com/epolixa/Shroomhearth-Datapack/wiki/Ender-Dragon) is the primary method of obtaining Endchants. When the Dragon is slain, all players involved in the battle will receive a random Endchant on an item in their equipment slots. 
 The slot priority for receiving an Endchant is: 
 1. Mainhand 
 2. Offhand
