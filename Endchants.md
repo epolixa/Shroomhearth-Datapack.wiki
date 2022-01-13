@@ -8,6 +8,7 @@ The slot priority for receiving an Endchant is:
 4. Chest
 5. Legs
 6. Feet 
+
 Any items that are not enchantable, or already have an enchantment above vanilla maximum, will be skipped. Exclusive enchantments will be respected, for instance an item with Bane of Arthropods will not be able to receive Smite VI (and instead would receive Unbreaking IV if Smite VI is rolled).
 
 Diamond tools with a single Endchant (and no other enchantments) will also sometimes generate in End City loot.
