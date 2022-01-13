@@ -1,4 +1,6 @@
-The Porcelain is a feature of the Shroomhearth Datapack that provides a custom dimension where players can freely use Creative mode.![The view from within the Porcelain](https://static.wikia.nocookie.net/bityardia/images/d/d2/2021-05-27_12.11.12.png/revision/latest/scale-to-width-down/1000?cb=20210527161236)
+The Porcelain is a feature of the Shroomhearth Datapack that provides a custom dimension where players can freely use Creative mode.
+
+![The view from within the Porcelain](https://static.wikia.nocookie.net/bityardia/images/d/d2/2021-05-27_12.11.12.png/revision/latest/scale-to-width-down/1000?cb=20210527161236)
 
 # Accessing
 Players may access The Porcelain at any time by using the Porcelain item.
