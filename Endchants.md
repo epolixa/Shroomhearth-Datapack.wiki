@@ -1,0 +1,1 @@
+"Endchants" or "Endchanting" is a feature of the Shroomhearth Datapack that provides means to bestow items with leveled enchantments that are one level above the normal vanilla maximum.
