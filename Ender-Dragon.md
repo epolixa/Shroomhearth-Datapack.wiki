@@ -20,3 +20,6 @@ When a Power is casted, its title will appear as a subtitle to the player in the
 When the Ender Dragon directly hits a player with its body, a "bite" sound is played and the player is briefly stunned (receiving one second of slowness and slow falling and cancelling Elytra flight) in addition to the normal damage that it causes.
 
 If a player takes too much successive damage from the Dragon's breath pools, they will be teleported randomly within the battle area.
+
+# Defeating
+When the Ender Dragon is slain, all mobs and pillars summoned by it will be cleared and a Dragon egg will appear on the End Portal if one is not there already. The Ender Dragon will also drop one broken Elytra. All players involved in the battle will then be granted Endchants on applicable items.
