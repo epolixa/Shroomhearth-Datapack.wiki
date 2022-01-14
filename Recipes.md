@@ -13,6 +13,8 @@ The Shroomhearth Datapack modifies some vanilla crafting recipes as well as addi
 ## Crafting
 * Bottle of Enchanting can be crafted from a Glass Bottle and any mob or player head.
 * Gunpowder can be crafted from Creeper Heads.
+* Bundles can be crafted with Rabbit Hide and String (provided until Bundles are added to vanilla).
+* Sculk Sensor can be crafted with Warped Wart Block, Cobbled Deepslate, Eye of Ender, and Redstone Dust in a pattern similar to a Piston (provided until Sculk blocks are added to vanilla in 1.19). 
 ## Furnace
 * Iron Block can be smelted from a Raw Iron Block. This takes 9 times as long as a typical smelting.
 ## Blast Furnace
