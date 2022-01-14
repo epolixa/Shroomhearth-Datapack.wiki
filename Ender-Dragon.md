@@ -1,5 +1,7 @@
 The Ender Dragon fight is enhanced by functionality provided by the Shroomhearth Datapack.
 
+![An Ender Dragon battle](https://cdn.discordapp.com/attachments/430751648562806785/931620064317308948/2022-01-14_13_44_34-Window.png)
+
 # Rage
 "Rage" is an additional resource that the Dragon may use to cast various Powers. The current amount of Rage is displayed as a secondary bossbar titled "RAGE" in the illageralt font.
 
