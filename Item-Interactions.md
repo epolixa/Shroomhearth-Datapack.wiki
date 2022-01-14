@@ -1,1 +1,1 @@
-TODO
+Numerous unique item interactions are provided by the Shroomhearth Datapack.
