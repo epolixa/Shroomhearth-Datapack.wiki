@@ -5,7 +5,7 @@ Most beds are an one for one colour change, with some exceptions, being:
 - Sleeping in a _Brown Bed_ will add you to team _Dark Red_
 - Sleeping in a _Pink Bed_ will add you to team _Light Purple_
 
-When a Player sleeps in a Bed, it will notify other players and note how many players are sleeping out of how many players can sleep. (Not in Nether, End or [Porcelain](https://github.com/epolixa/Shroomhearth-Datapack/wiki/The-Porcelain))
+When a Player sleeps in a Bed, it will notify other players and note how many players are sleeping out of how many players can sleep. (Not in Nether, End or [Porcelain)](https://github.com/epolixa/Shroomhearth-Datapack/wiki/The-Porcelain)
 
 For each Player that is sleeping it will add 10 ticks to the time.\
 &nbsp;&nbsp;&nbsp;&nbsp; If all Overworld Players sleep, it instantly skips the night, like in Vanilla Minecraft.
