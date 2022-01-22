@@ -9,6 +9,6 @@ When a Player sleeps in a Bed, it will notify other players and note how many pl
 
 For each Player that is sleeping it will add 10 ticks to the time
 
-If the Player wakes during the day, it will reset the Weather Status. 
+If the Player wakes during the day, it will reset the Weather Status. \
     This allows the player to sleep through Rain and Storms.
 
