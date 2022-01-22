@@ -10,9 +10,12 @@ There are **7** current Item Variants in the Shroomhearth Datapack, with many mo
 * Cog Crossbow
     * This is a Crossbow that Piglins can spawn with.
 * Firebrand
-    * This is a Axe that a Piglin Brute can spawn with.
+    * This is an Axe that a Piglin Brute can spawn with.
 * Heartstealer
-
+    * This is a Stone Sword that a Wither Skeleton can spawn with.
 * Highland Axe
+    * This is an Iron Axe that a Vindicator can spawn with.
 * Soul Crossbow
+    * This is a Crossbow that a Pillager can spawn with.
 * Soul Knife
+    * This is an Iron Sword that a Vex can spawn with.
