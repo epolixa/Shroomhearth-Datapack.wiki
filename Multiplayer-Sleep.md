@@ -1,5 +1,7 @@
 This is an enhancement to the Vanilla Minecraft Sleep System provided by the Shroomhearth Datapack.
 ![Beds](https://static.wikia.nocookie.net/minecraft_gamepedia/images/6/6b/Purple_Bed.png/revision/latest/scale-to-width-down/402?cb=20220105083319)
+
+
 When you sleep in a coloured bed, you will join a team and your name plate will change colour.
 Most beds are an one for one colour change, with some exceptions, being:
 - Sleeping in a _Brown Bed_ will add you to team _Dark Red_
