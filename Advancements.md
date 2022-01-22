@@ -1,4 +1,4 @@
-The Shroomhearth Server has added some Various Advancements to the game\
+The Shroomhearth Server has added some Various Advancements to the game
 - These add different challanges based some members own Achievements in the Past worlds or the current one
 - Some Advancements also guide the player towards various Shroomhearth Datapack Changes/Additions
 
