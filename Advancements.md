@@ -4,7 +4,7 @@ The Shroomhearth Server has added some Various Advancements to the game
 
 ![Advancement Tree](https://i.imgur.com/FyZMAl5.png)
 
-# _**Shroomhearth Advancements**_\
+# _**Shroomhearth Advancements**_
 **Advancement Tree**\
 Shroomhearth - Visit Spawn\
 \\\
