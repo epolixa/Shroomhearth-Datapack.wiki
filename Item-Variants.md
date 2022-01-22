@@ -6,10 +6,13 @@ Item Variants are items with unique textures provided by the Shroomhearth Resour
 There are **7** current Item Variants in the Shroomhearth Datapack, with many more to come!
 
 * Broken Sawblade
-    * asdsad
+    * This is a Golden Sword that Piglins can spawn with.
 * Cog Crossbow
+    * This is a Crossbow that Piglins can spawn with.
 * Firebrand
+    * This is a Axe that a Piglin Brute can spawn with.
 * Heartstealer
+
 * Highland Axe
 * Soul Crossbow
 * Soul Knife
