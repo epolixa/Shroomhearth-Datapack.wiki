@@ -10,7 +10,7 @@ There are **7** current Item Variants in the Shroomhearth Datapack, with many mo
 * Cog Crossbow
     * This is a Crossbow that Piglins can spawn with.
 * Firebrand
-    * This is an Axe that a Piglin Brute can spawn with.
+    * This is an Axe that a Piglin Brute can spawn with.\
  ![Firebrand Image](https://i.imgur.com/niL47tB.png)
 
 * Heartstealer
