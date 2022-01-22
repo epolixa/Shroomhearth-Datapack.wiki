@@ -7,7 +7,7 @@ Most beds are an one for one colour change, with some exceptions, being:
 
 When a Player sleeps in a Bed, it will notify other players and note how many players are sleeping out of how many players can sleep. (Not in Nether, End or [Porcelain](https://github.com/epolixa/Shroomhearth-Datapack/wiki/The-Porcelain)
 
-For each Player that is sleeping it will add 10 ticks to the time.
+For each Player that is sleeping it will add 10 ticks to the time.\
 &nbsp;&nbsp;&nbsp;&nbsp; If all Overworld Players sleep, it instantly skips the night, like in Vanilla Minecraft.
 
 If the Player wakes during the day, it will reset the Weather Status. \
