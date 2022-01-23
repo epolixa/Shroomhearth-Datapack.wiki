@@ -9,6 +9,8 @@ The Shroomhearth Datapack modifies some vanilla crafting recipes as well as addi
 ## Blast Furnace
 * Items that can be blasted for a Gold Nugget include Light Weighted Pressure Plate
 
+<br><br><br>
+
 # Additional Recipes
 ## Crafting
 * Bottle of Enchanting can be crafted from a Glass Bottle and any mob or player head.
