@@ -46,6 +46,7 @@ Shroomhearth - Visit Spawn\
 &nbsp; |--- [Mob Zapper](https://github.com/epolixa/Shroomhearth-Datapack/wiki/Mob-Warding) - Place an End Crystal to prevent natural monsters from spawning\
 &nbsp; |&emsp;&emsp;\\-- Headhunter X/35 - Collect a head from every hostile mob\
 &nbsp; |&emsp;&emsp;&emsp;\\-- Reanimated Reinforcements - Kill a Wither Skeleton that has been summoned by a [Wither](https://github.com/epolixa/Shroomhearth-Datapack/wiki/The-Wither)\
+&nbsp; |&emsp;&emsp;&emsp;\\-- Our Battle Will Be Legendary! - Defeat the Ender Dragon solo without dying
 &nbsp; |&emsp;&emsp;&emsp;\\-- Endchanted - Acquire an item with an [Endchantment](https://github.com/epolixa/Shroomhearth-Datapack/wiki/Endchants) Beyond maximum level\
 &nbsp; |&emsp;&emsp;\\-- Egg Harvest - Collect a [Spawn Egg](https://github.com/epolixa/Shroomhearth-Datapack/wiki/Spawn-Eggs) from a Spawner\
 &nbsp; |&emsp;&emsp;\\-- Accomplished Artificer X/7 - Find every [Item Variant](https://github.com/epolixa/Shroomhearth-Datapack/wiki/Item-Variants)
