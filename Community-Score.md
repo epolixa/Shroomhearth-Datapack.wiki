@@ -6,7 +6,7 @@ When your score ticks up, you are granted 1 Experience point and a Note Particle
 
 The more players that are around you, the quicker this goes up.
 
-You gain 1 communityTick everyone second for every player within the radius. After 300 communityTicks, you gain a Community Score)\
+You gain 1 communityTick every second for every player within the radius. After 300 communityTicks, you gain a Community Score)\
 ( 1communityTick*PlayerCountInRadius per second )
 
 This was added as a fun way of showing whose working near each other, usually during bigger Server projects.
