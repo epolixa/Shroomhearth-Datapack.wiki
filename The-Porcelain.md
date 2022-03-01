@@ -37,3 +37,6 @@ Upon entering the Porcelain, players are granted the "The Porcelain" advancement
 * It is possible to use Creative Mode to cheese Advancements while in the Porcelain. Advancements are not checked or managed whatsoever between entering or exiting.
 * The fact that anchors in the Overworld force load chunks along with the amount of runnable commands per anchor can potentially damage performance when many players are in the Porcelain.
 * Logging out while inside The Porcelain is not advisable as desync between server restarts can have adverse impact when the player tries to exit and return to their anchor.
+
+# Trivia
+* Other names considered for The Porcelain include "The Veil" and "The Alabaster".
