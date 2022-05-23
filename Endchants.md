@@ -41,5 +41,6 @@ Applicable Endchants include:
 * Smite VI
 * Soul Speed IV
 * Sweeping Edge IV
+* Swift Sneak IV
 * Thorns IV
 * Unbreaking IV
