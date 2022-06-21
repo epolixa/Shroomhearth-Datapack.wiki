@@ -7,6 +7,7 @@ There are **7** current Item Variants in the Shroomhearth Datapack, with many mo
 
 * Broken Sawblade
     * This is a Golden Sword that Piglins can spawn with.
+![](https://raw.githubusercontent.com/epolixa/Shroomhearth-Resourcepack/master/assets/minecraft/textures/item/broken_sawblade.png)
 * Cog Crossbow
     * This is a Crossbow that Piglins can spawn with.
 * Firebrand
