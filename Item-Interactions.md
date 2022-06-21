@@ -1,1 +1,1 @@
-Numerous unique item interactions are provided by the Shroomhearth Datapack.
+Numerous miscellaneous item interactions are provided by the Shroomhearth Datapack.
