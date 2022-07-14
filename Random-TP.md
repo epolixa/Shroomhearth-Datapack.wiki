@@ -1,1 +1,1 @@
-TODO
+Eating a Chorus Fruit at the center of the Spawn Pedestal will randomly teleport (/spreadplayers) the Player up to 10,000 blocks away.
