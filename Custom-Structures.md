@@ -1,1 +1,1 @@
-The Shroomhearth datapack includes custom structures designed by its players.
+(WIP) The Shroomhearth datapack is planning custom structures designed by its players.
